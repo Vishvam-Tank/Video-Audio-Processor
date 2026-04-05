@@ -1,0 +1,17 @@
+# Virtual env
+video_processor_env/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Binaries
+*.dll
+*.pyd
+*.so
+
+# Misc
+*.log
+.DS_Store
